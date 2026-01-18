@@ -1,0 +1,7 @@
+{
+  "name": "EduPath AI: Personal Tutor",
+  "description": "An AI-powered learning agent designed to provide inclusive and equitable quality education (UN SDG 4) through personalized tutoring, voice-enabled explanations, and interactive quizzes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
